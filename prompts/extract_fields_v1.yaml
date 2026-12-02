@@ -1,0 +1,17 @@
+name: extract_fields
+version: "1.0.0"
+description: >
+  Extract the member id and the date (YYYY-MM-DD) from a short report
+  snippet. Reply as two lines, "member_id: ..." and "date: ...",
+  using "not found" for anything missing.
+template: |
+  Extract the member id and the date (YYYY-MM-DD) from the following
+  report snippet. Reply with exactly two lines:
+  member_id: <value or "not found">
+  date: <value or "not found">
+
+  Snippet:
+  {input}
+model_params:
+  temperature: 0.0
+  max_tokens: 64

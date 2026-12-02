@@ -1,0 +1,16 @@
+name: classify_report
+version: "1.0.0"
+description: >
+  Classify a short member-report snippet into exactly one category:
+  billing, eligibility, claims, or provider. Reply with only the
+  category name, nothing else.
+template: |
+  Classify the following member report snippet into exactly one category:
+  billing, eligibility, claims, or provider.
+  Reply with only the category name, in lowercase, and nothing else.
+
+  Snippet:
+  {input}
+model_params:
+  temperature: 0.0
+  max_tokens: 16
